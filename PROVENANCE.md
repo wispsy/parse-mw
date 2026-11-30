@@ -1,6 +1,6 @@
 # Source provenance
 
-`parse-mw` is an original implementation for wispsy/parse_mw. It has no
+`parse-mw` is an original implementation for wispsy/parse-mw. It has no
 runtime dependencies and does not import or copy the implementations of
 parse_md or parse_html5.
 

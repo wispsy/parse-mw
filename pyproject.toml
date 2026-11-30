@@ -11,8 +11,8 @@ dependencies = []
 classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3.14", "Typing :: Typed"]
 
 [project.urls]
-Repository = "https://github.com/wispsy/parse_mw"
-Issues = "https://github.com/wispsy/parse_mw/issues"
+Repository = "https://github.com/wispsy/parse-mw"
+Issues = "https://github.com/wispsy/parse-mw/issues"
 
 [dependency-groups]
 dev = ["pytest>=8"]
