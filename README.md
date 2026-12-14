@@ -1,10 +1,31 @@
-# parse-mw
+<table>
+  <tr>
+    <td valign="middle">
+      <img src="docs/assets/parse-mw-avatar.png" width="75" alt="parse-mw mark" />
+    </td>
+    <td valign="middle">
+      <h1>parse-mw</h1>
+      <a href="docs/native-toolchain.md"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-manual-lightgrey" alt="CI 🍑: manual" /></a>
+      <a href="https://pypi.org/project/parse-mw/"><img src="https://img.shields.io/pypi/v/parse-mw" alt="PyPI version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/Python-3.14%2B-blue" alt="Python 3.14+" /></a>
+    </td>
+  </tr>
+</table>
 
 Bounded, source-preserving MediaWiki parsing and safe typed HTML rendering.
 Python 3.14+, with no runtime dependencies.
 
+## Quickstart
+
 ```sh
 python -m pip install parse-mw
+```
+
+Or in a compatible [evok](https://github.com/wispsy/evok) project:
+
+```sh
+ev add parse-mw
+ev install
 ```
 
 ```python
@@ -31,13 +52,4 @@ See [the API contract](docs/api.md). Defaults are 2,000,000 characters,
 100,000 nodes and 64 nesting levels; limits fail explicitly with diagnostics
 and never return partial documents.
 
-Development and distribution qualification:
-
-```sh
-uv sync --locked
-uv run --frozen python -m pytest
-uv run --frozen python scripts/check_distribution.py --output-dir /tmp/parse-mw-candidate
-```
-
-`release.yaml` uses the `pypi` environment and verifies tag/version/main before
-publication through Trusted Publishing.
+See [verification and release setup](docs/native-toolchain.md).
