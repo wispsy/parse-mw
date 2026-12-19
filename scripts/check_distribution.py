@@ -30,7 +30,7 @@ TEST_FILES = {
 }
 EXAMPLE_FILES = {"basic.py"}
 SOURCE_FILES = {
-    "README.md", "README-pypi.md", "docs/native-toolchain.md", "docs/assets/parse-mw-avatar.png", "scripts/verify.py", "CHANGELOG.md", "LICENSE", "PROVENANCE.md",
+    "README.md", "docs/native-toolchain.md", "docs/assets/parse-mw-avatar.png", "scripts/verify.py", "CHANGELOG.md", "LICENSE", "PROVENANCE.md",
     "docs/api.md", "examples/basic.py",
     "scripts/check_distribution.py",
     "src/parse_mw/__init__.py", "src/parse_mw/nodes.py",
@@ -182,7 +182,7 @@ def main() -> None:
     wheel_metadata = BytesParser(policy=default).parsebytes(files[f"{dist_info}/WHEEL"])
     require(wheel_metadata.get("Root-Is-Purelib") == "true", "wheel must be pure Python")
     require(wheel_metadata.get_all("Tag") == ["py3-none-any"], "unexpected wheel tag")
-    verify_metadata(files[f"{dist_info}/METADATA"], (root / "README-pypi.md").read_bytes(), version)
+    verify_metadata(files[f"{dist_info}/METADATA"], (root / "README.md").read_bytes(), version)
     verify_record(files, dist_info)
     archived = source_files(source, f"parse_mw-{version}")
     expected_source = SOURCE_FILES | {"PKG-INFO", "pyproject.toml"}

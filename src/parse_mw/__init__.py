@@ -16,7 +16,7 @@ from .renderers import (
     TypedRenderer, render,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "Bold", "BoldItalic", "BulletList", "Category", "Code", "Comment",
