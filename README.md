@@ -1,13 +1,13 @@
 <table>
   <tr>
     <td valign="middle">
-      <img src="docs/assets/parse-mw-avatar.png" width="75" alt="parse-mw mark" />
+      <img src="https://raw.githubusercontent.com/wispsy/parse-mw/main/docs/assets/parse-mw-avatar.png" width="75" alt="parse-mw mark" />
     </td>
     <td valign="middle">
       <h1>parse-mw</h1>
-      <a href="docs/native-toolchain.md"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-manual-lightgrey" alt="CI 🍑: manual" /></a>
-      <a href="https://pypi.org/project/parse-mw/"><img src="https://img.shields.io/pypi/v/parse-mw" alt="PyPI version" /></a>
-      <a href="#quickstart"><img src="https://img.shields.io/badge/Python-3.14%2B-blue" alt="Python 3.14+" /></a>
+      <a href="https://github.com/wispsy/parse-mw/actions/workflows/checks.yaml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/parse-mw/"><img src="https://img.shields.io/pypi/v/parse-mw" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -21,7 +21,7 @@ Python 3.14+, with no runtime dependencies.
 python -m pip install parse-mw
 ```
 
-Or in a compatible [evok](https://github.com/wispsy/evok) project:
+Or in a compatible [Evok](https://github.com/wispsy/evok) project:
 
 ```sh
 ev add parse-mw
@@ -48,8 +48,8 @@ HTML is escaped by default. `RendererContext(trust="trusted")` permits explicit
 raw tags, but it is not sanitization. Links, file URLs and custom node output
 are handled through caller-owned callbacks.
 
-See [the API contract](docs/api.md). Defaults are 2,000,000 characters,
+See [the API contract](https://github.com/wispsy/parse-mw/blob/main/docs/api.md). Defaults are 2,000,000 characters,
 100,000 nodes and 64 nesting levels; limits fail explicitly with diagnostics
 and never return partial documents.
 
-See [verification and release setup](docs/native-toolchain.md).
+See [verification and release setup](https://github.com/wispsy/parse-mw/blob/main/docs/native-toolchain.md).
